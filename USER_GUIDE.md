@@ -1,6 +1,6 @@
 # User guide: grid frequency collapse simulator
 
-**Open the demo:** https://vinuki-thiranya.github.io/Power-System-Frequency-Stability/ or download the repository and double-click `docs/index.html`. It runs entirely in your browser (current Chrome, Edge or Firefox). Nothing is installed or uploaded, and no internet connection is needed once the page has loaded.
+**Open the demo:** https://vinuki-thiranya.github.io/Power-System-Frequency-Stability-/ or download the repository and double-click `docs/index.html`. It runs entirely in your browser (current Chrome, Edge or Firefox). Nothing is installed or uploaded, and no internet connection is needed once the page has loaded.
 
 ![Labelled screenshot of the demo](figures/demo-screenshot-labelled.png)
 

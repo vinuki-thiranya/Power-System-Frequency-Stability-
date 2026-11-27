@@ -2,7 +2,7 @@
 
 A small, verified model of the grid frequency during the 9 February 2025 island-wide blackout, used to test which single fix would have kept the lights on.
 
-**[Live demo](https://vinuki-thiranya.github.io/Power-System-Frequency-Stability/)** · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vinuki-thiranya/Power-System-Frequency-Stability/blob/main/notebook/Power-System-Frequency-Stability.ipynb)
+**[Live demo](https://vinuki-thiranya.github.io/Power-System-Frequency-Stability-/)** · [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vinuki-thiranya/Power-System-Frequency-Stability-/blob/main/notebook/Power-System-Frequency-Stability.ipynb)
 
 ![Screenshot of the web demo](figures/demo-screenshot.png)
 
@@ -18,7 +18,7 @@ About half of the generation at that moment was rooftop solar. The published inv
 
 **Notebook:** click the *Open in Colab* badge above, then *Runtime → Run all*. Nothing needs installing, and it finishes in a few minutes on a free runtime (about 3 minutes of processor time on a laptop).
 
-**Web demo:** open the [live demo](https://vinuki-thiranya.github.io/Power-System-Frequency-Stability/), or download this repository and double-click `docs/index.html`. It needs no internet connection.
+**Web demo:** open the [live demo](https://vinuki-thiranya.github.io/Power-System-Frequency-Stability-/), or download this repository and double-click `docs/index.html`. It needs no internet connection.
 
 **Run locally (optional):**
 
